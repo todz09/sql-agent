@@ -1,0 +1,9 @@
+[project]
+name = "p4-sql-agent"
+version = "0.1.0"
+description = "Text-to-SQL agent with LangChain, Groq, and Streamlit"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
