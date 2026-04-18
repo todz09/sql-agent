@@ -75,8 +75,8 @@ p4-sql-agent/
 ## Setup
 ```bash
 # 1. Clone and enter
-git clone https://github.com/Vedant-1404/p4-sql-agent.git
-cd p4-sql-agent
+git clone https://github.com/todz09/sql-agent.git
+cd sql-agent
 
 # 2. Create virtual environment
 python3 -m venv venv
